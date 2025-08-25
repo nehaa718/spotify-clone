@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify Clone</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="utility.css">
+</head>
+
+<body>
+  <div class="container flex bg-black">
+    
+    <!-- Left Sidebar -->
+    <div class="left">
+      <div class="close">
+        <img class="invert" src="img/close.svg" alt="close menu">
+      </div>
+
+      <div class="home bg-grey rounded m-1 p-1">
+        <div class="logo">
+          <img width="120" class="invert" src="img/logo.svg" alt="Spotify Logo">
+        </div>
+        <ul>
+          <li><img class="invert" src="img/home.svg" alt="home">Home</li>
+          <li><img class="invert" src="img/search.svg" alt="search">Search</li>
+        </ul>
+      </div>
+
+      <div class="library bg-grey rounded m-1 p-1">
+        <div class="heading">
+          <img class="invert" src="img/playlist.svg" alt="playlist">
+          <h2>Your Library</h2>
+        </div>
+        <div class="songList">
+          <ul>
+            <!-- Songs dynamically load here -->
+          </ul>
+        </div>
+
+        <footer class="footer">
+          <ul>
+            <li><a href="https://www.spotify.com/jp/legal/">Legal</a></li>
+            <li><a href="https://www.spotify.com/jp/privacy/">Privacy Center</a></li>
+            <li><a href="https://www.spotify.com/jp/legal/privacy-policy/">Privacy Policy</a></li>
+            <li><a href="https://www.spotify.com/jp/legal/cookies-policy/">Cookies</a></li>
+            <li><a href="https://www.spotify.com/jp/legal/privacy-policy/#s3">About Ads</a></li>
+            <li><a href="https://www.spotify.com/jp/accessibility/">Accessibility</a></li>
+          </ul>
+        </footer>
+      </div>
+    </div>
+
+    <!-- Right Main Content -->
+    <div class="right bg-grey rounded">
+      <div class="header">
+        <div class="nav">
+          <div class="hamburgerContainer">
+            <img width="40" class="invert hamburger" src="img/hamburger.svg" alt="menu">
+            <svg width="24" height="24" fill="none" stroke="#fff" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <path d="M15 6L9.7 11.3c-.3.3-.5.5-.5.7s.2.4.5.7L15 18" />
+            </svg>
+            <svg width="24" height="24" fill="none" stroke="#fff" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <path d="M9 18l5.3-5.3c.3-.3.5-.5.5-.7s-.2-.4-.5-.7L9 6" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="buttons">
+          <button class="signupbtn">Sign up</button>
+          <button class="loginbtn">Log in</button>
+        </div>
+      </div>
+
+      <div class="spotifyPlaylists">
+        <h1>Spotify Playlists</h1>
+        <div class="cardContainer">
+          <!-- Albums dynamically load here -->
+        </div>
+
+        <!-- Playbar -->
+        <div class="playbar">
+          <div class="seekbar">
+            <div class="circle"></div>
+          </div>
+
+          <div class="abovebar">
+            <div class="songinfo">Not Playing</div>
+            <div class="songbuttons">
+              <img id="previous" src="img/prevsong.svg" alt="previous">
+              <img id="play" src="img/play.svg" alt="play/pause">
+              <img id="next" src="img/nextsong.svg" alt="next">
+            </div>
+            <div class="songtime">00:00 / 00:00</div>
+            <div class="volume">
+              <img width="25" src="img/volume.svg" alt="volume">
+              <div class="range">
+                <input type="range" min="0" max="100">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

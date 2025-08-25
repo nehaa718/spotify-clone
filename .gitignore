@@ -1,0 +1,11 @@
+Songs/
+  copy/
+    info.json
+    cover.jpg
+    *.mp3
+  ncs/
+    info.json
+    cover.jpg
+    *.mp3
+
+img/
